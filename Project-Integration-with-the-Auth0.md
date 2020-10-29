@@ -87,3 +87,29 @@ Then on the **Configure **Method add this
             app.UseAuthentication();
 
             app.UseAuthorization();
+
+
+
+
+On the AppSettings.Json add this
+
+
+  "Jwt": {
+    "Key": "Smart Apartment Data",
+    "Issuer": "https://localhost:44386",
+    "TokenExpiration": "3"
+  },
+
+  "Auth0": {
+    "domain": "herotechng.us.auth0.com",
+    "audience": "https://localhost:44386/",
+    "client_id": "nNouWDtODw50tjcg2yvaZN80XliNDJbh",
+    "client_secret": "iy1TzVew_N5PrkeyeFBNXq_GdNli94HeiTYIy2XRKCvLlM1WlIttGp9i4jkixrmg",
+    "connection": "EmployeeDirDB",
+    "grant_type": "password"
+
+  },
+
+
+
+These are the Auth0 parameters gotten after the Tenancy profiling
