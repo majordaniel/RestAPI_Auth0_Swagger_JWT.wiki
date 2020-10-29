@@ -93,9 +93,8 @@ Then on the **Configure **Method add this
 
 On the AppSettings.Json add this
 
-
-  "Jwt": {
-    "Key": "Smart Apartment Data",
+            "Jwt": {
+            "Key": "Smart Apartment Data",
     "Issuer": "https://localhost:44386",
     "TokenExpiration": "3"
   },
@@ -109,7 +108,6 @@ On the AppSettings.Json add this
     "grant_type": "password"
 
   },
-
 
 
 These are the Auth0 parameters gotten after the Tenancy profiling
