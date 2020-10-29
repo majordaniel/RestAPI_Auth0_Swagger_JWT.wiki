@@ -95,10 +95,9 @@ On the AppSettings.Json add this
 
             "Jwt": {
             "Key": "Smart Apartment Data",
-    "Issuer": "https://localhost:44386",
-    "TokenExpiration": "3"
-  },
-
+            "Issuer": "https://localhost:44386",
+           "TokenExpiration": "3"
+                  },
             "Auth0": {
            "domain": "herotechng.us.auth0.com",
          "audience": "https://localhost:44386/",
@@ -106,7 +105,6 @@ On the AppSettings.Json add this
          "client_secret": "iy1TzVew_N5PrkeyeFBNXq_GdNli94HeiTYIy2XRKCvLlM1WlIttGp9i4jkixrmg",
        "connection": "EmployeeDirDB",
             "grant_type": "password"
-
             },
 
 
