@@ -101,8 +101,8 @@ On the AppSettings.Json add this
             "Auth0": {
            "domain": "herotechng.us.auth0.com",
          "audience": "https://localhost:44386/",
-           "client_id": "nNouWDtODw50tjcg2yvaZN80XliNDJbh",
-         "client_secret": "iy1TzVew_N5PrkeyeFBNXq_GdNli94HeiTYIy2XRKCvLlM1WlIttGp9i4jkixrmg",
+           "client_id": "ixxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+         "client_secret": "ixxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
        "connection": "EmployeeDirDB",
             "grant_type": "password"
             },
